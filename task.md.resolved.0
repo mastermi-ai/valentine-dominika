@@ -1,0 +1,9 @@
+# Task: Valentine's Day Page for Dominika
+
+- [ ] Initialize Vite React project <!-- id: 0 -->
+- [ ] Setup assets (Copy user photo, find teddy bear GIF) <!-- id: 1 -->
+- [ ] Implement Main View (Question, Buttons, "No" button logic) <!-- id: 2 -->
+- [ ] Implement Success View (Photo, Message, Heart Animation) <!-- id: 3 -->
+- [ ] Style and Polish (CSS, Fonts, Animations) <!-- id: 4 -->
+- [ ] Verify application locally <!-- id: 5 -->
+- [ ] Prepare for Vercel deployment <!-- id: 6 -->
